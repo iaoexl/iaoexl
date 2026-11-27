@@ -55,12 +55,7 @@
 </p>
 
 <!--
-## 请我喝杯咖啡
+## 支持这个项目（Support This Project）
 
-|     微信赞赏码     |       支付宝        |       支付宝红包        |
-| :----------------: | :-----------------: | :-----------------: |
-| <img src="images/wx.jpg" alt="赞赏码" width="200"> | <img src="images/zfb.jpg" alt="支付宝" width="200">| <img src="images/zfb_hb.jpg" alt="支付宝红包" width="200">|
+如果这个项目对你有帮助，欢迎[赞助支持](SPONSOR.md)。
 -->
-
-
-
